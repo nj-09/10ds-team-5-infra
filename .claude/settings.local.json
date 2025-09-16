@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run dev:*)",
+      "Bash(code .)",
+      "Bash(open:*)",
+      "Read(//var/folders/lt/9snkwl411hd8ymwdr54pcrc80000gn/T/TemporaryItems/NSIRD_screencaptureui_DMBlOi/**)",
+      "Read(//var/folders/lt/9snkwl411hd8ymwdr54pcrc80000gn/T/TemporaryItems/NSIRD_screencaptureui_A9vCNC/**)",
+      "Read(//var/folders/lt/9snkwl411hd8ymwdr54pcrc80000gn/T/TemporaryItems/NSIRD_screencaptureui_ut9tat/**)",
+      "Bash(npx vercel:*)",
+      "Bash(npm i:*)",
+      "Read(//var/folders/lt/9snkwl411hd8ymwdr54pcrc80000gn/T/TemporaryItems/NSIRD_screencaptureui_Bp2XzM/**)",
+      "Read(//var/folders/lt/9snkwl411hd8ymwdr54pcrc80000gn/T/TemporaryItems/NSIRD_screencaptureui_dUffp5/**)",
+      "Read(//Users/nj/**)",
+      "Read(//var/folders/lt/9snkwl411hd8ymwdr54pcrc80000gn/T/TemporaryItems/NSIRD_screencaptureui_TyhNPc/**)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

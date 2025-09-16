@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: 'GDS Transport', Arial, sans-serif;
+  }
+
+  body {
+    @apply bg-gov-grey-1 text-gov-black;
+  }
+}
+
+@layer components {
+  .gov-button {
+    @apply bg-gov-green text-white px-6 py-3 rounded font-medium hover:bg-opacity-90 transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-gov-yellow focus:ring-offset-2;
+  }
+
+  .gov-button-secondary {
+    @apply bg-gov-grey-2 text-white px-6 py-3 rounded font-medium hover:bg-opacity-90 transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-gov-yellow focus:ring-offset-2;
+  }
+
+  .gov-card {
+    @apply bg-white rounded-lg shadow-sm border border-gov-grey-3 p-6;
+  }
+
+  .gov-heading {
+    @apply text-gov-blue-dark font-bold;
+  }
+}
